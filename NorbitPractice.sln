@@ -6,6 +6,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataTypes2", "DataTypes2\Da
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OOP", "OOP\OOP.csproj", "{A3B1909B-BA02-4B15-8449-04350DAC4CD1}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Collections", "Collections\Collections.csproj", "{C5BD2150-C86E-4EF6-8FD3-D955AA5D99E3}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -24,5 +26,9 @@ Global
 		{A3B1909B-BA02-4B15-8449-04350DAC4CD1}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A3B1909B-BA02-4B15-8449-04350DAC4CD1}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A3B1909B-BA02-4B15-8449-04350DAC4CD1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5BD2150-C86E-4EF6-8FD3-D955AA5D99E3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5BD2150-C86E-4EF6-8FD3-D955AA5D99E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5BD2150-C86E-4EF6-8FD3-D955AA5D99E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5BD2150-C86E-4EF6-8FD3-D955AA5D99E3}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
