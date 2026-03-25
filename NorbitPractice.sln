@@ -8,6 +8,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OOP", "OOP\OOP.csproj", "{A
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Collections", "Collections\Collections.csproj", "{C5BD2150-C86E-4EF6-8FD3-D955AA5D99E3}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatabaseFirstTask", "DatabaseFirstTask\DatabaseFirstTask.csproj", "{6DBD2398-2FFE-42D8-B569-24A17B9E68EC}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -30,5 +32,9 @@ Global
 		{C5BD2150-C86E-4EF6-8FD3-D955AA5D99E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C5BD2150-C86E-4EF6-8FD3-D955AA5D99E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C5BD2150-C86E-4EF6-8FD3-D955AA5D99E3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6DBD2398-2FFE-42D8-B569-24A17B9E68EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6DBD2398-2FFE-42D8-B569-24A17B9E68EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6DBD2398-2FFE-42D8-B569-24A17B9E68EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6DBD2398-2FFE-42D8-B569-24A17B9E68EC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
